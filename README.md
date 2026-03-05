@@ -1,0 +1,2 @@
+# VoiceCamAssistantSource
+Android Plugins
