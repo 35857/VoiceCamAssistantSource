@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/layout_activity_onboarding.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/drawable_bg_indicator_inactive.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/drawable/bg_indicator_inactive.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/xml_accessibility_service_config.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/layout_activity_settings.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/drawable_bg_status_indicator.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/drawable/bg_status_indicator.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/layout_item_onboarding_page.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/layout/item_onboarding_page.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/drawable_bg_indicator_active.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/drawable/bg_indicator_active.xml"
+    },
+    {
+        "merged": "com.voicecam.assistant.app-merged_res-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.voicecam.assistant.app-main-38:/drawable/ic_launcher_foreground.xml"
+    }
+]

@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.voicecam.assistant"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 核心权限 -->
+12    <uses-permission android:name="android.permission.BIND_ACCESSIBILITY_SERVICE" />
+12-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:6:5-85
+12-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:6:22-82
+13    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+13-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:7:5-71
+13-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:7:22-68
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:8:5-77
+14-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:8:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+15-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:9:5-89
+15-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:9:22-86
+16    <uses-permission android:name="android.permission.VIBRATE" />
+16-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:10:5-66
+16-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:10:22-63
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:11:5-77
+17-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:11:22-74
+18
+19    <!-- 可选权限 -->
+20    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+20-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:14:5-78
+20-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:14:22-75
+21
+22    <permission
+22-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+23        android:name="com.voicecam.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.voicecam.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:16:5-72:19
+29        android:allowBackup="true"
+29-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:17:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.12.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/db2b7ac0bb1a3c26e7f7118f22ce39c2/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:icon="@mipmap/ic_launcher"
+33-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:18:9-43
+34        android:label="@string/app_name"
+34-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:19:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:20:9-54
+36        android:supportsRtl="true"
+36-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:21:9-35
+37        android:theme="@style/Theme.VoiceCamAssistant" >
+37-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:22:9-55
+38
+39        <!-- 主界面 -->
+40        <activity
+40-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:26:9-34:20
+41            android:name="com.voicecam.assistant.ui.MainActivity"
+41-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:27:13-44
+42            android:exported="true"
+42-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:28:13-36
+43            android:theme="@style/Theme.VoiceCamAssistant" >
+43-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:29:13-59
+44            <intent-filter>
+44-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:30:13-33:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:31:17-69
+45-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:31:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:32:17-77
+47-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:32:27-74
+48            </intent-filter>
+49        </activity>
+50
+51        <!-- 引导页 -->
+52        <activity
+52-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:37:9-40:62
+53            android:name="com.voicecam.assistant.ui.OnboardingActivity"
+53-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:38:13-50
+54            android:exported="false"
+54-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:39:13-37
+55            android:theme="@style/Theme.VoiceCamAssistant" />
+55-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:40:13-59
+56
+57        <!-- 设置页 -->
+58        <activity
+58-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:43:9-46:62
+59            android:name="com.voicecam.assistant.ui.SettingsActivity"
+59-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:44:13-48
+60            android:exported="false"
+60-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:45:13-37
+61            android:theme="@style/Theme.VoiceCamAssistant" />
+61-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:46:13-59
+62
+63        <!-- 无障碍服务 -->
+64        <service
+64-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:49:9-59:19
+65            android:name="com.voicecam.assistant.service.VoiceCameraService"
+65-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:50:13-55
+66            android:exported="false"
+66-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:51:13-37
+67            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+67-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:52:13-79
+68            <intent-filter>
+68-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:53:13-55:29
+69                <action android:name="android.accessibilityservice.AccessibilityService" />
+69-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:54:17-92
+69-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:54:25-89
+70            </intent-filter>
+71
+72            <meta-data
+72-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:56:13-58:72
+73                android:name="android.accessibilityservice"
+73-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:57:17-60
+74                android:resource="@xml/accessibility_service_config" />
+74-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:58:17-69
+75        </service>
+76
+77        <!-- 前台服务 -->
+78        <service
+78-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:62:9-70:19
+79            android:name="com.voicecam.assistant.service.VoiceRecognitionService"
+79-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:63:13-60
+80            android:exported="false"
+80-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:64:13-37
+81            android:foregroundServiceType="microphone"
+81-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:65:13-55
+82            android:permission="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" >
+82-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:66:13-83
+83            <property
+83-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:67:13-69:64
+84                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+84-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:68:17-76
+85                android:value="voice_recognition_for_camera" />
+85-->/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/src/main/AndroidManifest.xml:69:17-61
+86        </service>
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+90            android:authorities="com.voicecam.assistant.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.2.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/e792059070320c3012f5d73b5fc42da2/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/8ba21a6957e4596472377517a701ccba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/8ba21a6957e4596472377517a701ccba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/8ba21a6957e4596472377517a701ccba/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/yoda.zhong/.gradle/caches/8.13/transforms/fb6423d7d9eb613a6357d9aeaa9b7de1/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122    </application>
+123
+124</manifest>

@@ -1,0 +1,4 @@
+#Sat Feb 28 17:03:16 CST 2026
+base.0=/Users/yoda.zhong/Gitzone/VoiceCamAssistant/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

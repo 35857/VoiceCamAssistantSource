@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="primary">#00C853</color>
+    <color name="primary_dark">#00A844</color>
+    <color name="primary_light">#69F0AE</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2D2D2D</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_hint">#80FFFFFF</color>
+    
+    <!-- 状态颜色 -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#FF5252</color>
+    <color name="warning">#FFC107</color>
+    
+    <!-- 悬浮窗颜色 -->
+    <color name="overlay_listening">#00C853</color>
+    <color name="overlay_error">#FF5252</color>
+    <color name="overlay_inactive">#757575</color>
+    
+    <!-- 其他 -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="ripple_color">#3300C853</color>
+</resources>
